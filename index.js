@@ -1,0 +1,1 @@
+console.log("Aplicación ejecutada correctamente desde Jenkins y Docker");

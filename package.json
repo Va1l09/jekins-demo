@@ -1,0 +1,10 @@
+{
+  "name": "jekins-demo",
+  "version": "1.0.0",
+  "description": "Proyecto de Jenkins Pipeline con Docker y GitHub",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/test.js"
+  }
+}
